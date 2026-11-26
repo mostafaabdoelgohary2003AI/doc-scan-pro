@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt="doc-scan-pro logo"></p>
+
 # doc-scan-pro
 
 Turn a messy phone photo of a paper sheet into a flat, print-ready scan —
